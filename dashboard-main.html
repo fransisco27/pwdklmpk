@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Admin - Sistem Informasi Inventory Sekolah</title>
+    <link rel="stylesheet" href="css/dashboard-styles.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <h2>📚 Inventory</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="dashboard-main.html" class="nav-item active">
+                    <span class="icon">📊</span>
+                    <span>Dashboard</span>
+                </a>
+                <a href="kelas.html" class="nav-item">
+                    <span class="icon">🏫</span>
+                    <span>Kelas</span>
+                </a>
+                <a href="siswa.html" class="nav-item">
+                    <span class="icon">👥</span>
+                    <span>Siswa</span>
+                </a>
+                <a href="pembayaran.html" class="nav-item">
+                    <span class="icon">💰</span>
+                    <span>Pembayaran</span>
+                </a>
+            </nav>
+            <div class="sidebar-footer">
+                <a href="index.html" class="logout-btn">🚪 Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="dashboard-header">
+                <h1>Selamat Datang, Admin</h1>
+                <p class="current-date" id="currentDate"></p>
+            </header>
+
+            <!-- Dashboard Menu -->
+            <div class="menu-section active">
+                <div class="section-title">
+                    <h2>📊 Dashboard</h2>
+                </div>
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">🏫</div>
+                        <div class="stat-content">
+                            <h3>Total Kelas</h3>
+                            <p class="stat-number">12</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">👥</div>
+                        <div class="stat-content">
+                            <h3>Total Siswa</h3>
+                            <p class="stat-number">180+</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">💰</div>
+                        <div class="stat-content">
+                            <h3>Pembayaran Bulan Ini</h3>
+                            <p class="stat-number">120</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="kelas-list">
+                    <h3>Daftar Kelas - Klik untuk Melihat Detail</h3>
+                    <div class="kelas-grid" id="kelasGrid">
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/dashboard-main.js"></script>
+</body>
+</html>
